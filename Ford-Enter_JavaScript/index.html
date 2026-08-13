@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ford</title>
+    <link rel="stylesheet" href="css/geral.css">
+    <link rel="stylesheet" href="css/main_home.css">
+    <link rel="stylesheet" href="css/mediaQuery.css">
+    <script src="js/carousel.js"></script>
+</head>
+<body>
+    <header>
+        <img id="logo-ford" src="img/logo-ford-256.png" alt="logo-ford">
+        <nav class="navegacao">
+            <a class="links" href="index.html">Home</a>
+            <a class="links" href="lancamento.html">Lançamento</a>
+            <a class="links" href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <div id="carousel"></div>
+        <div id="carousel-title"></div>
+        <script>
+            carouselArr.push(new Carousel("imagem_1.jpg","Esta é a nova Ranger Ford 2022. Verifique novidades.","lancamento.html"));
+            carouselArr.push(new Carousel("imagem_2.jpg","Ford a nossa história","#"));
+            carouselArr.push(new Carousel("imagem_3.jpg","Nova Ford Bronco Sport 2022","lancamento.html"));
+            Carousel.Start(carouselArr);
+        </script>
+    </main>
+
+    <footer>
+        <div id="Redes">
+            <p id="textorodape">Redes socias </p> <a href="https://www.facebook.com/FordBrasil/?locale=pt_BR"><img class="redessociais" src="img/facebook-50.png" alt="Facebook"></a> <a href="https://www.instagram.com/fordbrasil/"><img class="redessociais" src="img/instagram-logo-50.png" alt="instagram logo"></a> <a href="youtube.com/fordbrasil?reload=9&sttick=0"><img class="redessociais" src="img/youtube-squared-50.png" alt=""></a>
+        </div>
+
+        <p id="copyriti">
+            Copyright © 2022 Ford Motor Company
+        </p>
+
+        <div id="logorodape">
+            <img id="imgrodape" src="img/ford-96.png" alt="">
+        </div>
+    </footer>
+</body>
+</html>

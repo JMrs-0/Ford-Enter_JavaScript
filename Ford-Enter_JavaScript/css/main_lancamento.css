@@ -1,0 +1,133 @@
+main{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+}
+
+iframe{
+    width: 60%;
+    height: auto;
+    aspect-ratio: 1337 / 752;
+    margin-top: 10px;
+}
+
+#textovideo{
+    display: flex;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#demonstracao{
+    display: flex;
+    justify-content: space-around;
+}
+
+.textocarros{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #005cff;
+}
+
+.textocarros2{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 23px;
+}
+
+.botao{
+    display: block;
+    margin: 30px auto 0;
+    margin-bottom: 30px;
+    padding: 12px 45px;
+    background-color: #005cff; 
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao:hover{
+    background-color: #003fb3;
+}
+
+.divbutao:hover{
+    transform: translateY(-15px);
+}
+
+div#compare {
+    font-family: "Montserrat", sans-serif;
+    position: fixed;
+    display: none;
+    width: 100%;
+    max-width: 800px;
+    min-width: 400px;
+    height: 90vh;
+    max-height: 725px;
+    min-height: 350px;
+    background: #fff;
+    top: calc(100vh - 90%);
+    left: 28.5vw;
+    border-radius: 10px;
+    -webkit-box-shadow: 1px 1px 6px 0px rgb(0 0 0 / 34%);
+    box-shadow: 1px 1px 6px 0px rgb(0 0 0 / 34%);
+}
+
+:root {
+    --cor_margens: #1b357e;
+    --cor_botoes: #1351db;
+    --cor_cinza_claro: #ebedf3;
+}
+
+#compare table {
+    border-collapse: collapse;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2vh;
+    margin-bottom: 10px;
+}
+
+#compare th,
+#compare td {
+    text-align: left;
+    padding: 8px;
+}
+
+#compare td:nth-child(1) {
+    font-weight: 700;
+    width: 40%;
+}
+
+#compare tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#compare .botao_div {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    padding: 1% 0% 1% 0%;
+    margin-bottom: 2%;
+}
+
+#compare .botao {
+    display: flex;
+    width: 40%;
+    padding: 2%;
+    background-color: var(--cor_botoes);
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 100%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+#compare .botao:hover {
+    background-color: var(--cor_margens);
+    transform: scale(1.05);
+}
